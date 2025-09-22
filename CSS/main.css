@@ -1,0 +1,22 @@
+/* 全局css设置 */
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    font-family: FZFENGYS;
+}
+
+/* 定义本地字体 */
+@font-face {
+    font-family: FZZZYX;
+    src: url(/FONT//FZZuoZYXTJW-B.TTF);
+}
+@font-face{
+    font-family: FZFENGYS;
+    src: url(/FONT/FZFengYSJW-R.TTF);
+}
+@font-face{
+    font-family: FZYXT;
+    src: url(/FONT/FZYiXTJW-EB.TTF);
+}

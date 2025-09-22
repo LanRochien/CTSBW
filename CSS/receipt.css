@@ -1,0 +1,111 @@
+/* 配方receipt页css设计 */
+.receiptwarp{
+    width: 60%;
+    margin: 70px auto 0;
+}
+.receiptwarp>.header{
+    margin-bottom: 30px;
+    text-align: center;
+}
+.receiptwarp>.header>h1{
+    font-size: 24px;
+    font-family: FZZZYX;
+}
+.receiptwarp>.content{
+    width: fit-content;
+    /* 消除浮动影响 */
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+.receiptwarp>.content>.img{
+    float: left;   
+    width: 50%;
+    min-width: 150px;
+    margin: 0 20px ;
+}
+
+.receiptwarp>.content>.img>img{
+    min-width: 150px;
+    width: 100%; 
+}
+.receiptwarp>.content>.section{
+    min-width:500px;
+    height: auto;
+}
+.receiptwarp>.content>.section>p{
+    width: 100%;
+    font-size: 13px;
+    font-family: Georgia,  serif;
+    font-weight:500;
+    line-height: 1.7;
+}
+/* 选中文章进行首字下沉 */
+.receiptwarp>.content>.section>p:first-child::first-letter{
+    color: #333;
+    float: left;
+    font-size: 2em;
+    background-color: rgb(249, 249, 249);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 0 7px;
+    margin-left:  10px;
+    margin-right: 10px;
+    margin-top: -5px;
+    box-shadow: 3px 3px 0px #29dbdf;
+}
+/* 配方单css设计 */
+.receiptwarp>.outer_receipt{
+    margin-left: 20px;
+    padding: 3px 3px;
+    border: 0.5px solid rgb(215, 206, 137);
+}
+.receiptwarp>.outer_receipt>.inner_receipt{
+    padding: 20px 20px;
+    border: 0.5px solid rgb(215, 206, 137);
+    overflow: hidden;
+    zoom: 0.9;
+}
+.inner_receipt>h4{
+    display: inline-block;
+    padding-bottom: 3px;
+    border-bottom: 1.5px solid black;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: sans-serif;
+}
+.inner_receipt>.star{
+    float: right;
+}
+.inner_receipt>.serving{
+    font-size: 12px;
+    color: #858585;
+    font-style: italic;
+    margin-bottom: 15px;
+
+}
+.inner_receipt>.ingredients_list{
+    font-size: 12px;
+    zoom: 0.8;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+.inner_receipt>.garnish{
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.inner_receipt>.garnish>span{
+    color: red;
+    font-family: sans-serif;
+    font-weight: 500;
+}
+.inner_receipt>.directions{
+    list-style: lower-roman;
+    display: block;
+    font-size: 12px;
+    zoom: 0.83;
+    line-height: 1.7;
+}
+.inner_receipt>.directions>li{
+    padding: 5px 0;
+}
