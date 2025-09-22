@@ -1,29 +1,3 @@
-# demo
-
-This template should help get you started developing with Vue 3 in Vite.
-
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin).
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vitejs.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+<img width="1817" height="991" alt="1" src="https://github.com/user-attachments/assets/824412f6-9d13-4b86-84b6-853701773650" />
+<img width="1280" height="685" alt="2" src="https://github.com/user-attachments/assets/691c6dd3-dac8-44d4-b0d1-96672d8cd93d" />
+<img width="1814" height="975" alt="3" src="https://github.com/user-attachments/assets/8beb9a1f-76ef-4745-bf15-423e89578886" />
